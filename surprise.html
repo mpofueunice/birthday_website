@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Birthday Legend</a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav class="nav" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="memories.html">Memories</a>
+      <a href="message.html">Message</a>
+      <a href="reasons.html">Reasons</a>
+      <a href="surprise.html">Surprise</a>
+    </nav>
+  </header>
+
+  <main class="page surprise-page">
+    <section class="surprise-box">
+      <h1>One More Thing...</h1>
+      <p>Click the button below for your birthday surprise.</p>
+
+      <button class="btn primary" id="surpriseBtn">
+        Open Surprise 🎁
+      </button>
+
+      <div class="hidden-surprise" id="hiddenSurprise">
+        <h2>Happy Birthday mylove! 🏆</h2>
+
+        <p>
+          This moment is just for you. I hope this makes your day special ❤️
+        </p>
+
+        <!-- VIDEO -->
+        <div class="video-container">
+          <video controls muted playsinline>
+            <source src="video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for Mr Motlhokodise ⚡</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
